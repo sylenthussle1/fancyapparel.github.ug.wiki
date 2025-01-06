@@ -1,0 +1,12 @@
+Welcome to the fancyapparel.github.ug wiki!
+# !**FANCY APPAREL UG**[](fancylogo.png)
+## PLACE YOUR ORDER NOW TO GET THE BEST SERVICES.IN UGANDA...
+### $$PRODUCTS$$
+     
+
+
+##MORE ABOUT FANCYAPPAREL UG.
+A SMALL ONLINE DDUUKA BASED IN KLA UGANDA 🇺🇬 PLACE ORDERS NOW.
+WHATSAPP (TEXT)-+256768595523
+EMAIL- fancyapparelug1@gmail.com
+
